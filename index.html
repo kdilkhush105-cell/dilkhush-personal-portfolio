@@ -1,365 +1,98 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Dilkhush Patel | Personal Portfolio</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #0f172a;
-    color: white;
-    line-height: 1.7;
-}
-
-header {
-    background: #111827;
-    text-align: center;
-    padding: 25px 10px;
-}
-
-header h1 {
-    color: #38bdf8;
-    font-size: 32px;
-}
-
-header p {
-    color: #cbd5e1;
-}
-
-nav {
-    background: #1e293b;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    padding: 15px;
-}
-
-nav button {
-    background: transparent;
-    color: white;
-    border: none;
-    padding: 12px 15px;
-    font-size: 15px;
-    border-radius: 7px;
-    cursor: pointer;
-}
-
-nav button:hover,
-nav button.active {
-    background: #0284c7;
-}
-
-.page {
-    display: none;
-    min-height: 65vh;
-    padding: 45px 20px;
-}
-
-.page.active {
-    display: block;
-}
-
-.container {
-    max-width: 900px;
-    margin: auto;
-}
-
-h2 {
-    color: #38bdf8;
-    margin-bottom: 20px;
-    font-size: 30px;
-}
-
-.home {
-    text-align: center;
-    padding-top: 100px;
-    background: linear-gradient(135deg,#0f172a,#164e63);
-}
-
-.home h2 {
-    font-size: 36px;
-}
-
-.home p {
-    font-size: 19px;
-}
-
-.card {
-    background: #1e293b;
-    padding: 25px;
-    margin: 18px 0;
-    border-radius: 12px;
-    border: 1px solid #334155;
-}
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 15px;
-}
-
-.skill {
-    background: #334155;
-    padding: 20px;
-    text-align: center;
-    border-radius: 9px;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th, td {
-    border: 1px solid #475569;
-    padding: 12px;
-    text-align: center;
-}
-
-th {
-    background: #0284c7;
-}
-
-.table-box {
-    overflow-x: auto;
-}
-
-input, textarea {
-    width: 100%;
-    padding: 13px;
-    margin: 10px 0;
-    border: none;
-    border-radius: 7px;
-    background: #0f172a;
-    color: white;
-}
-
-.submit {
-    background: #0284c7;
-    color: white;
-    padding: 13px 25px;
-    border: none;
-    border-radius: 7px;
-}
-
-footer {
-    background: #111827;
-    text-align: center;
-    padding: 25px;
-    color: #cbd5e1;
-}
-
-@media(max-width:600px) {
-    nav button {
-        padding: 10px;
-        font-size: 13px;
-    }
-
-    .home h2 {
-        font-size: 27px;
-    }
-
-    .skills-grid {
-        grid-template-columns: 1fr;
-    }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dilkhush Kumar | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-    <h1>Dilkhush Patel</h1>
-    <p>My Personal Portfolio Website</p>
-</header>
-
-<nav>
-    <button class="active" onclick="showPage('home',this)">Home</button>
-    <button onclick="showPage('about',this)">About</button>
-    <button onclick="showPage('skills',this)">Skills</button>
-    <button onclick="showPage('education',this)">Education</button>
-    <button onclick="showPage('projects',this)">Projects</button>
-    <button onclick="showPage('contact',this)">Contact</button>
-</nav>
-
-<!-- HOME -->
-
-<section class="page home active" id="home">
-    <div class="container">
-        <h2>Hello, I'm Dilkhush Patel</h2>
-        <p>BCA Student | Aspiring Web Developer</p>
-        <p>Welcome to my personal portfolio.</p>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>Dilkhush Kumar</h1>
+        <p>BCA 1st Semester Student | Aspiring IT Professional</p>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-</section>
+  </header>
 
-<!-- ABOUT -->
+  <main class="container">
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h2>Learning Today, Building Tomorrow.</h2>
+        <p>Hello! I am Dilkhush Kumar. I enjoy learning about computers and web development. My goal is to become an IT professional.</p>
+        <a class="primary-link" href="#about">Explore My Portfolio</a>
+      </div>
+      <div class="hero-card" aria-label="Portfolio introduction">
+        <span class="hero-initials">DK</span>
+        <h3>Dilkhush Kumar</h3>
+        <p>Web Development Learner</p>
+      </div>
+    </section>
 
-<section class="page" id="about">
-    <div class="container">
-        <h2>About Me</h2>
-        <div class="card">
-            <p>
-                My name is Dilkhush Patel.
-                I am a BCA student at Ganga Global
-                Institute of Management Studies.
+    <section id="about" class="section-card">
+      <h2>About Me</h2>
+      <p>I am a BCA 1st Semester student. I am interested in technology, programming and creating useful websites. I am currently learning HTML, CSS and JavaScript basics.</p>
+    </section>
 
-                I am interested in Web Development,
-                Programming and Technology.
+    <section id="skills" class="section-card">
+      <h2>My Learning Areas</h2>
+      <div class="skill-grid">
+        <article class="skill-item"><h3>HTML</h3><p>Page structure, tags, forms and tables.</p></article>
+        <article class="skill-item"><h3>CSS</h3><p>Colors, layouts, Flexbox, Grid and responsive design.</p></article>
+        <article class="skill-item"><h3>JavaScript</h3><p>Beginner-level interactivity and page behavior.</p></article>
+        <article class="skill-item"><h3>C Programming</h3><p>Learning programming fundamentals.</p></article>
+      </div>
+    </section>
 
-                My goal is to become a Software Developer.
-            </p>
-        </div>
-    </div>
-</section>
+    <section id="education" class="section-card">
+      <h2>Education</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Course</th><th>Institution</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>BCA</td><td>Ganga Global Institute of Management Studies</td><td>1st Semester</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-<!-- SKILLS -->
+    <section id="contact" class="section-card">
+      <h2>Contact Me</h2>
+      <p>Use this sample form to practice HTML form elements.</p>
+      <form id="contact-form">
+        <label for="name">Your Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" required>
 
-<section class="page" id="skills">
-    <div class="container">
-        <h2>My Skills</h2>
-        <div class="skills-grid">
-            <div class="skill">HTML5</div>
-            <div class="skill">CSS3</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Python</div>
-            <div class="skill">C Programming</div>
-            <div class="skill">Computer Basics</div>
-        </div>
-    </div>
-</section>
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="Enter your email" required>
 
-<!-- EDUCATION -->
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option>General Inquiry</option>
+          <option>Web Development</option>
+          <option>Collaboration</option>
+        </select>
 
-<section class="page" id="education">
-    <div class="container">
-        <h2>My Education</h2>
-        <div class="table-box">
-            <table>
-                <tr>
-                    <th>Course</th>
-                    <th>Institute</th>
-                    <th>Status</th>
-                </tr>
-                <tr>
-                    <td>BCA</td>
-                    <td>Ganga Global</td>
-                    <td>Ongoing</td>
-                </tr>
-                <tr>
-                    <td>12th</td>
-                    <td>Bihar Board</td>
-                    <td>Completed</td>
-                </tr>
-                <tr>
-                    <td>10th</td>
-                    <td>Bihar Board</td>
-                    <td>Completed</td>
-                </tr>
-            </table>
-        </div>
-    </div>
-</section>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
 
-<!-- PROJECTS -->
+        <button type="submit">Submit</button>
+      </form>
+      <p class="form-note">Note: This is a front-end demo form. It does not send messages to an email account.</p>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
 
-<section class="page" id="projects">
-    <div class="container">
-        <h2>My Projects</h2>
-
-        <div class="card">
-            <h3>Personal Portfolio Website</h3>
-            <p>
-                Created using HTML and CSS.
-                This website displays my profile,
-                skills and education.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Web Development Practice</h3>
-            <p>
-                Practicing website design,
-                HTML structure and CSS styling.
-            </p>
-        </div>
-    </div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="page" id="contact">
-    <div class="container">
-        <h2>Contact Me</h2>
-
-        <div class="card">
-            <form onsubmit="sendMessage(event)">
-                <input type="text"
-                       placeholder="Your Name" required>
-
-                <input type="email"
-                       placeholder="Your Email" required>
-
-                <textarea rows="5"
-                          placeholder="Your Message"
-                          required></textarea>
-
-                <button class="submit" type="submit">
-                    Send Message
-                </button>
-            </form>
-
-            <p>Instagram: @d_patel_vines01</p>
-        </div>
-    </div>
-</section>
-
-<footer>
-    <h3>Dilkhush Patel</h3>
-    <p>BCA Student | Aspiring Web Developer</p>
-    <p>Designed and Developed by Dilkhush Patel</p>
-    <p>© 2026 All Rights Reserved</p>
-</footer>
-
-<script>
-function showPage(pageId, button) {
-
-    let pages = document.querySelectorAll(".page");
-
-    pages.forEach(function(page) {
-        page.classList.remove("active");
-    });
-
-    document.getElementById(pageId)
-        .classList.add("active");
-
-    let buttons = document.querySelectorAll("nav button");
-
-    buttons.forEach(function(btn) {
-        btn.classList.remove("active");
-    });
-
-    button.classList.add("active");
-
-    window.scrollTo(0, 0);
-}
-
-function sendMessage(event) {
-    event.preventDefault();
-    alert("Thank you! This is a demo contact form.");
-    event.target.reset();
-}
-</script>
-
+  <footer><p>© 2026 Dilkhush Kumar | Personal Portfolio Website</p></footer>
+  <script src="script.js"></script>
 </body>
 </html>
